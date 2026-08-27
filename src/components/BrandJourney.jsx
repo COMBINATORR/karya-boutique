@@ -300,7 +300,8 @@ export function BrandJourney() {
                 type="button"
                 onClick={() => scrollToStep(i)}
                 className={[
-                  'px-0.5 text-center font-display text-[9px] font-semibold uppercase leading-snug tracking-[0.08em] transition-colors duration-200 lg:text-[10px]',
+                  'px-0.5 text-center font-display text-[9px] font-semibold uppercase',
+                  'leading-snug tracking-[0.08em] transition-colors duration-200 lg:text-[10px]',
                   i === active
                     ? 'text-[var(--text-light)]'
                     : 'text-[var(--text-light)]/35 hover:text-[var(--text-light)]/60',
