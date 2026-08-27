@@ -29,7 +29,13 @@ export function Footer() {
       }}
     >
       <div className="container-wide">
-        <div className="grid gap-10 border-b border-[var(--border-color)] pb-10 sm:gap-12 sm:pb-12 lg:grid-cols-12 lg:items-start lg:gap-10 lg:pb-14">
+        <div
+          className={[
+            "grid gap-10 border-b border-[var(--border-color)] pb-10",
+            "sm:gap-12 sm:pb-12",
+            "lg:grid-cols-12 lg:items-start lg:gap-10 lg:pb-14",
+          ].join(" ")}
+        >
           <div className="flex flex-col items-center text-center sm:items-start sm:text-left lg:col-span-5">
             <a
               href="#top"
