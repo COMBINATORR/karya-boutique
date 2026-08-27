@@ -51,7 +51,12 @@ export function Footer() {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2 text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)] sm:justify-start sm:px-0 sm:hover:bg-transparent"
+                    className={[
+                      'flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2',
+                      'text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)]',
+                      'transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)]',
+                      'sm:justify-start sm:px-0 sm:hover:bg-transparent',
+                    ].join(' ')}
                   >
                     {t(item.key)}
                   </a>
@@ -60,12 +65,21 @@ export function Footer() {
             </ul>
           </nav>
 
-          <div className="flex flex-col items-center gap-3 text-center sm:items-start sm:text-left lg:col-span-3 lg:items-end lg:text-right">
+          <div
+            className={[
+              'flex flex-col items-center gap-3 text-center',
+              'sm:items-start sm:text-left',
+              'lg:col-span-3 lg:items-end lg:text-right',
+            ].join(' ')}
+          >
             <p className="eyebrow !text-[10px]">{t('footer.contactLabel')}</p>
             <div className="flex items-center gap-2">
               <a
                 href={PHONE_TEL}
-                className="min-h-11 text-base font-semibold leading-[2.75rem] text-[var(--text-primary)] transition-colors hover:text-[var(--accent-cognac)] sm:min-h-0 sm:leading-snug sm:text-lg"
+                className={[
+                  'min-h-11 text-base font-semibold leading-[2.75rem] text-[var(--text-primary)]',
+                  'transition-colors hover:text-[var(--accent-cognac)] sm:min-h-0 sm:leading-snug sm:text-lg',
+                ].join(' ')}
               >
                 {PHONE_DISPLAY}
               </a>
@@ -90,7 +104,10 @@ export function Footer() {
             </a>
             <a
               href="#location"
-              className="text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] transition-colors hover:text-[var(--accent-cognac)]"
+              className={[
+                'text-[11px] font-display font-bold uppercase tracking-[0.12em]',
+                'text-[var(--text-muted)] transition-colors hover:text-[var(--accent-cognac)]',
+              ].join(' ')}
             >
               {t('footer.toContacts')}
             </a>
