@@ -83,7 +83,10 @@ export function Footer() {
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cognac)]"
+              className={
+                'inline-flex items-center gap-1.5 text-[13px] font-medium ' +
+                'text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cognac)]'
+              }
             >
               <InstagramIcon className="h-3.5 w-3.5" strokeWidth={1.6} />
               {INSTAGRAM_HANDLE}
