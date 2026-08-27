@@ -51,7 +51,12 @@ export function Footer() {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2 text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)] sm:justify-start sm:px-0 sm:hover:bg-transparent"
+                    className={
+                      'flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2 ' +
+                      'text-[11px] font-display font-bold uppercase tracking-[0.12em] ' +
+                      'text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-muted)] ' +
+                      'hover:text-[var(--text-primary)] sm:justify-start sm:px-0 sm:hover:bg-transparent'
+                    }
                   >
                     {t(item.key)}
                   </a>
@@ -65,7 +70,10 @@ export function Footer() {
             <div className="flex items-center gap-2">
               <a
                 href={PHONE_TEL}
-                className="min-h-11 text-base font-semibold leading-[2.75rem] text-[var(--text-primary)] transition-colors hover:text-[var(--accent-cognac)] sm:min-h-0 sm:leading-snug sm:text-lg"
+                className={
+                  'min-h-11 text-base font-semibold leading-[2.75rem] text-[var(--text-primary)] ' +
+                  'transition-colors hover:text-[var(--accent-cognac)] sm:min-h-0 sm:leading-snug sm:text-lg'
+                }
               >
                 {PHONE_DISPLAY}
               </a>
@@ -83,14 +91,20 @@ export function Footer() {
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[var(--text-secondary)] transition-colors hover:text-[var(--accent-cognac)]"
+              className={
+                'inline-flex items-center gap-1.5 text-[13px] font-medium text-[var(--text-secondary)] ' +
+                'transition-colors hover:text-[var(--accent-cognac)]'
+              }
             >
               <InstagramIcon className="h-3.5 w-3.5" strokeWidth={1.6} />
               {INSTAGRAM_HANDLE}
             </a>
             <a
               href="#location"
-              className="text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-muted)] transition-colors hover:text-[var(--accent-cognac)]"
+              className={
+                'text-[11px] font-display font-bold uppercase tracking-[0.12em] ' +
+                'text-[var(--text-muted)] transition-colors hover:text-[var(--accent-cognac)]'
+              }
             >
               {t('footer.toContacts')}
             </a>
