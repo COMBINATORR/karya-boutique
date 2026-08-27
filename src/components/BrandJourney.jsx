@@ -216,7 +216,12 @@ export function BrandJourney() {
       <span className="eyebrow mb-1 block text-[var(--accent-cognac-soft)] sm:mb-2">
         {t('journey.eyebrow')}
       </span>
-      <h2 className="h2-editorial text-[clamp(1.65rem,4.5vw,3rem)] tracking-tight text-[var(--text-light)]">
+      <h2
+        className={[
+          'h2-editorial text-[clamp(1.65rem,4.5vw,3rem)]',
+          'tracking-tight text-[var(--text-light)]',
+        ].join(' ')}
+      >
         {t('journey.title')}
       </h2>
     </header>
@@ -237,20 +242,40 @@ export function BrandJourney() {
               transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
               className="flex min-h-[7rem] flex-col sm:min-h-[8.5rem]"
             >
-              <p className="font-display text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--accent-cognac-soft)] sm:text-xs">
+              <p
+                className={[
+                  'font-display text-[11px] font-bold uppercase',
+                  'tracking-[0.2em] text-[var(--accent-cognac-soft)] sm:text-xs',
+                ].join(' ')}
+              >
                 {t(step.yearKey)}
               </p>
-              <h3 className="mt-1.5 font-display text-[clamp(1.35rem,3.5vw,1.85rem)] font-bold leading-[1.15] tracking-tight text-[var(--text-light)] sm:mt-2.5">
+              <h3
+                className={[
+                  'mt-1.5 font-display text-[clamp(1.35rem,3.5vw,1.85rem)]',
+                  'font-bold leading-[1.15] tracking-tight text-[var(--text-light)] sm:mt-2.5',
+                ].join(' ')}
+              >
                 {t(step.titleKey)}
               </h3>
-              <p className="mt-2 max-w-xl text-[13px] leading-[1.55] text-[var(--text-light)]/65 sm:mt-3 sm:text-[14px] sm:leading-[1.65]">
+              <p
+                className={[
+                  'mt-2 max-w-xl text-[13px] leading-[1.55]',
+                  'text-[var(--text-light)]/65 sm:mt-3 sm:text-[14px] sm:leading-[1.65]',
+                ].join(' ')}
+              >
                 {t(step.descKey)}
               </p>
             </motion.div>
           </AnimatePresence>
         </div>
 
-        <div className="relative hidden min-h-[220px] overflow-hidden rounded-[var(--radius-sm)] bg-[var(--bg-dark-elevated)] lg:col-span-6 lg:block lg:min-h-[280px] xl:min-h-[320px]">
+        <div
+          className={[
+            'relative hidden min-h-[220px] overflow-hidden rounded-[var(--radius-sm)]',
+            'bg-[var(--bg-dark-elevated)] lg:col-span-6 lg:block lg:min-h-[280px] xl:min-h-[320px]',
+          ].join(' ')}
+        >
           <AnimatePresence mode="wait">
             <motion.div
               key={step.image}
@@ -266,14 +291,24 @@ export function BrandJourney() {
                 className="h-full w-full object-cover object-center"
                 draggable={false}
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/5" />
+              <div
+                className={[
+                  'pointer-events-none absolute inset-0',
+                  'bg-gradient-to-t from-black/40 via-transparent to-black/5',
+                ].join(' ')}
+              />
             </motion.div>
           </AnimatePresence>
         </div>
       </div>
 
       <div className="mt-3 lg:hidden sm:mt-4">
-        <div className="relative aspect-[16/9] max-h-[160px] sm:max-h-none overflow-hidden rounded-[var(--radius-sm)] bg-[var(--bg-dark-elevated)]">
+        <div
+          className={[
+            'relative aspect-[16/9] max-h-[160px] sm:max-h-none overflow-hidden',
+            'rounded-[var(--radius-sm)] bg-[var(--bg-dark-elevated)]',
+          ].join(' ')}
+        >
           <AnimatePresence mode="wait">
             <motion.img
               key={step.image}
@@ -300,7 +335,8 @@ export function BrandJourney() {
                 type="button"
                 onClick={() => scrollToStep(i)}
                 className={[
-                  'px-0.5 text-center font-display text-[9px] font-semibold uppercase leading-snug tracking-[0.08em] transition-colors duration-200 lg:text-[10px]',
+                  'px-0.5 text-center font-display text-[9px] font-semibold uppercase',
+                  'leading-snug tracking-[0.08em] transition-colors duration-200 lg:text-[10px]',
                   i === active
                     ? 'text-[var(--text-light)]'
                     : 'text-[var(--text-light)]/35 hover:text-[var(--text-light)]/60',
@@ -337,9 +373,17 @@ export function BrandJourney() {
             }
           }}
         >
-          <div className="pointer-events-none absolute left-2 right-2 top-1/2 h-px -translate-y-1/2 rounded-full bg-white/20 sm:left-1 sm:right-1" />
           <div
-            className="pointer-events-none absolute left-2 top-1/2 h-px -translate-y-1/2 rounded-full bg-white transition-[width] duration-300 ease-out sm:left-1"
+            className={[
+              'pointer-events-none absolute left-2 right-2 top-1/2',
+              'h-px -translate-y-1/2 rounded-full bg-white/20 sm:left-1 sm:right-1',
+            ].join(' ')}
+          />
+          <div
+            className={[
+              'pointer-events-none absolute left-2 top-1/2 h-px -translate-y-1/2',
+              'rounded-full bg-white transition-[width] duration-300 ease-out sm:left-1',
+            ].join(' ')}
             style={{ width: `calc((100% - 1rem) * ${progress})` }}
           />
 
@@ -355,7 +399,10 @@ export function BrandJourney() {
                   e.stopPropagation()
                   scrollToStep(i)
                 }}
-                className="absolute top-1/2 z-[1] flex h-8 w-8 -translate-x-1/2 -translate-y-1/2 items-center justify-center sm:h-9 sm:w-9"
+                className={[
+                  'absolute top-1/2 z-[1] flex h-8 w-8 -translate-x-1/2 -translate-y-1/2',
+                  'items-center justify-center sm:h-9 sm:w-9',
+                ].join(' ')}
                 style={{ left: `calc(0.5rem + (100% - 1rem) * ${left / 100})` }}
                 aria-label={t(s.labelKey)}
                 aria-current={on ? 'step' : undefined}
@@ -364,7 +411,8 @@ export function BrandJourney() {
                   className={[
                     'block rounded-full transition-all duration-300',
                     on
-                      ? 'h-3 w-3 bg-white shadow-[0_0_0_4px_rgba(255,255,255,0.14)] sm:h-3.5 sm:w-3.5'
+                      ? 'h-3 w-3 bg-white shadow-[0_0_0_4px_rgba(255,255,255,0.14)]'
+                        + ' sm:h-3.5 sm:w-3.5'
                       : passed
                         ? 'h-2 w-2 bg-white sm:h-2.5 sm:w-2.5'
                         : 'h-2 w-2 border-2 border-white/35 bg-[var(--bg-dark)] sm:h-2.5 sm:w-2.5',
@@ -375,7 +423,12 @@ export function BrandJourney() {
           })}
 
           <div
-            className="pointer-events-none absolute top-1/2 z-[2] h-4 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-white shadow-[0_0_10px_rgba(255,255,255,0.2)] transition-[left] duration-300 ease-out sm:h-[20px] sm:w-8"
+            className={[
+              'pointer-events-none absolute top-1/2 z-[2] h-4 w-7 -translate-x-1/2',
+              '-translate-y-1/2 rounded-full border-2 border-white bg-white',
+              'shadow-[0_0_10px_rgba(255,255,255,0.2)]',
+              'transition-[left] duration-300 ease-out sm:h-[20px] sm:w-8',
+            ].join(' ')}
             style={{ left: `calc(0.5rem + (100% - 1rem) * ${progress})` }}
             aria-hidden
           />
@@ -388,7 +441,8 @@ export function BrandJourney() {
               type="button"
               onClick={() => scrollToStep(i)}
               className={[
-                'text-center font-sans text-[10px] tabular-nums tracking-wide transition-colors duration-200 lg:text-[11px]',
+                'text-center font-sans text-[10px] tabular-nums tracking-wide',
+                'transition-colors duration-200 lg:text-[11px]',
                 i === active
                   ? 'font-medium text-[var(--text-light)]/80'
                   : 'text-[var(--text-light)]/30 hover:text-[var(--text-light)]/50',
@@ -401,7 +455,12 @@ export function BrandJourney() {
 
         <div className="mt-3 flex items-center justify-between gap-3 sm:mt-4">
           <div className="min-w-0 sm:hidden">
-            <p className="truncate font-display text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-light)]">
+            <p
+              className={[
+                'truncate font-display text-[11px] font-semibold',
+                'uppercase tracking-[0.14em] text-[var(--text-light)]',
+              ].join(' ')}
+            >
               {t(step.labelKey)}
             </p>
             <p className="mt-0.5 text-[11px] tabular-nums text-[var(--text-light)]/40">
@@ -410,7 +469,12 @@ export function BrandJourney() {
           </div>
 
           <div className="ml-auto flex items-center gap-2.5">
-            <span className="hidden font-sans text-[11px] tabular-nums tracking-wide text-[var(--text-light)]/40 sm:inline">
+            <span
+              className={[
+                'hidden font-sans text-[11px] tabular-nums',
+                'tracking-wide text-[var(--text-light)]/40 sm:inline',
+              ].join(' ')}
+            >
               {active + 1}
               <span className="text-[var(--text-light)]/25"> / {n}</span>
             </span>
@@ -418,7 +482,13 @@ export function BrandJourney() {
               type="button"
               onClick={prev}
               disabled={active === 0}
-              className="karya-carousel-nav flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border border-white/15 text-[var(--text-light)] transition-colors hover:border-white/35 hover:bg-white/[0.06] active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9"
+              className={[
+                'karya-carousel-nav flex h-8 w-8 items-center',
+                'justify-center rounded-[var(--radius-sm)]',
+                'border border-white/15 text-[var(--text-light)] transition-colors',
+                'hover:border-white/35 hover:bg-white/[0.06] active:scale-95',
+                'disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9',
+              ].join(' ')}
               aria-label={t('journey.prev')}
             >
               <ChevronLeft className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={1.8} />
@@ -427,7 +497,13 @@ export function BrandJourney() {
               type="button"
               onClick={next}
               disabled={active === n - 1}
-              className="karya-carousel-nav flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border border-white/15 text-[var(--text-light)] transition-colors hover:border-white/35 hover:bg-white/[0.06] active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9"
+              className={[
+                'karya-carousel-nav flex h-8 w-8 items-center',
+                'justify-center rounded-[var(--radius-sm)]',
+                'border border-white/15 text-[var(--text-light)] transition-colors',
+                'hover:border-white/35 hover:bg-white/[0.06] active:scale-95',
+                'disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9',
+              ].join(' ')}
               aria-label={t('journey.next')}
             >
               <ChevronRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={1.8} />
@@ -436,7 +512,12 @@ export function BrandJourney() {
         </div>
 
         {!reduced ? (
-          <p className="mt-3 text-center font-display text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--text-light)]/30 sm:mt-4">
+          <p
+            className={[
+              'mt-3 text-center font-display text-[10px]',
+              'font-bold uppercase tracking-[0.14em] text-[var(--text-light)]/30 sm:mt-4',
+            ].join(' ')}
+          >
             {t('journey.scrollHint')}
           </p>
         ) : null}
@@ -463,7 +544,10 @@ export function BrandJourney() {
           style={{ height: `${Math.max(260, 80 + n * 55)}vh` }}
         >
           <div
-            className="sticky top-0 flex min-h-[100dvh] flex-col justify-center bg-[var(--bg-dark)] py-5 sm:py-7 lg:py-8"
+            className={[
+              'sticky top-0 flex min-h-[100dvh] flex-col justify-center',
+              'bg-[var(--bg-dark)] py-5 sm:py-7 lg:py-8',
+            ].join(' ')}
             style={{
               paddingTop: 'max(1.25rem, var(--safe-top))',
               paddingBottom: 'max(1.25rem, var(--safe-bottom))',
