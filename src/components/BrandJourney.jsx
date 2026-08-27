@@ -68,6 +68,9 @@ const STEPS = [
 
 const IMG_V = 21
 
+const NAV_BUTTON_CLASS =
+  'karya-carousel-nav flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border border-white/15 text-[var(--text-light)] transition-colors hover:border-white/35 hover:bg-white/[0.06] active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9'
+
 /**
  * Brand journey — sticky story stage; vertical scroll advances steps.
  * Header + story + timeline pinned seamlessly inside 100dvh.
@@ -418,7 +421,7 @@ export function BrandJourney() {
               type="button"
               onClick={prev}
               disabled={active === 0}
-              className="karya-carousel-nav flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border border-white/15 text-[var(--text-light)] transition-colors hover:border-white/35 hover:bg-white/[0.06] active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9"
+              className={NAV_BUTTON_CLASS}
               aria-label={t('journey.prev')}
             >
               <ChevronLeft className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={1.8} />
@@ -427,7 +430,7 @@ export function BrandJourney() {
               type="button"
               onClick={next}
               disabled={active === n - 1}
-              className="karya-carousel-nav flex h-8 w-8 items-center justify-center rounded-[var(--radius-sm)] border border-white/15 text-[var(--text-light)] transition-colors hover:border-white/35 hover:bg-white/[0.06] active:scale-95 disabled:cursor-not-allowed disabled:opacity-30 sm:h-9 sm:w-9"
+              className={NAV_BUTTON_CLASS}
               aria-label={t('journey.next')}
             >
               <ChevronRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={1.8} />
