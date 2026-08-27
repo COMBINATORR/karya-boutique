@@ -237,13 +237,19 @@ export function BrandJourney() {
               transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
               className="flex min-h-[7rem] flex-col sm:min-h-[8.5rem]"
             >
-              <p className="font-display text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--accent-cognac-soft)] sm:text-xs">
+              <p
+                className="font-display text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--accent-cognac-soft)] sm:text-xs"
+              >
                 {t(step.yearKey)}
               </p>
-              <h3 className="mt-1.5 font-display text-[clamp(1.35rem,3.5vw,1.85rem)] font-bold leading-[1.15] tracking-tight text-[var(--text-light)] sm:mt-2.5">
+              <h3
+                className="mt-1.5 font-display text-[clamp(1.35rem,3.5vw,1.85rem)] font-bold leading-[1.15] tracking-tight text-[var(--text-light)] sm:mt-2.5"
+              >
                 {t(step.titleKey)}
               </h3>
-              <p className="mt-2 max-w-xl text-[13px] leading-[1.55] text-[var(--text-light)]/65 sm:mt-3 sm:text-[14px] sm:leading-[1.65]">
+              <p
+                className="mt-2 max-w-xl text-[13px] leading-[1.55] text-[var(--text-light)]/65 sm:mt-3 sm:text-[14px] sm:leading-[1.65]"
+              >
                 {t(step.descKey)}
               </p>
             </motion.div>
