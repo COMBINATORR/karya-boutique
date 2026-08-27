@@ -250,7 +250,13 @@ export function BrandJourney() {
           </AnimatePresence>
         </div>
 
-        <div className="relative hidden min-h-[220px] overflow-hidden rounded-[var(--radius-sm)] bg-[var(--bg-dark-elevated)] lg:col-span-6 lg:block lg:min-h-[280px] xl:min-h-[320px]">
+        <div
+          className={[
+            'relative hidden min-h-[220px] overflow-hidden',
+            'rounded-[var(--radius-sm)] bg-[var(--bg-dark-elevated)]',
+            'lg:col-span-6 lg:block lg:min-h-[280px] xl:min-h-[320px]',
+          ].join(' ')}
+        >
           <AnimatePresence mode="wait">
             <motion.div
               key={step.image}
