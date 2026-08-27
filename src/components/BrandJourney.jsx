@@ -375,7 +375,11 @@ export function BrandJourney() {
           })}
 
           <div
-            className="pointer-events-none absolute top-1/2 z-[2] h-4 w-7 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-white shadow-[0_0_10px_rgba(255,255,255,0.2)] transition-[left] duration-300 ease-out sm:h-[20px] sm:w-8"
+            className={[
+              "pointer-events-none absolute top-1/2 z-[2] h-4 w-7 -translate-x-1/2 -translate-y-1/2",
+              "rounded-full border-2 border-white bg-white shadow-[0_0_10px_rgba(255,255,255,0.2)]",
+              "transition-[left] duration-300 ease-out sm:h-[20px] sm:w-8",
+            ].join(" ")}
             style={{ left: `calc(0.5rem + (100% - 1rem) * ${progress})` }}
             aria-hidden
           />
