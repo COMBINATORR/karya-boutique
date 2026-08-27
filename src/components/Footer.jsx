@@ -10,6 +10,9 @@ import { BrandMark } from '@/components/BrandMark'
 import { InstagramIcon } from '@/components/InstagramIcon'
 import { useToast } from '@/components/Toast'
 
+const NAV_LINK_CLASS_NAME =
+  'flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2 text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)] sm:justify-start sm:px-0 sm:hover:bg-transparent'
+
 export function Footer() {
   const { t } = useTranslation()
   const { showToast } = useToast()
@@ -49,10 +52,7 @@ export function Footer() {
             <ul className="mx-auto grid max-w-xs grid-cols-2 gap-x-4 gap-y-1 sm:mx-0 sm:max-w-none sm:gap-x-8">
               {NAV.map((item) => (
                 <li key={item.href}>
-                  <a
-                    href={item.href}
-                    className="flex min-h-11 items-center justify-center rounded-[var(--radius-sm)] px-2 text-[11px] font-display font-bold uppercase tracking-[0.12em] text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-muted)] hover:text-[var(--text-primary)] sm:justify-start sm:px-0 sm:hover:bg-transparent"
-                  >
+                  <a href={item.href} className={NAV_LINK_CLASS_NAME}>
                     {t(item.key)}
                   </a>
                 </li>
